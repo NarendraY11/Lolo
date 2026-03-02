@@ -34,9 +34,10 @@ export function PhotoGallery() {
   return (
     <section className="py-20 px-4 max-w-6xl mx-auto">
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
+        initial={{ opacity: 0, filter: "blur(10px)" }}
+        whileInView={{ opacity: 1, filter: "blur(0px)" }}
+        viewport={{ once: true, margin: "-10%" }}
+        transition={{ duration: 1.2, ease: "easeOut" }}
         className="text-center mb-12"
       >
         <h2 className="font-handwriting text-5xl md:text-6xl text-rose-600 mb-4">Our Memories</h2>

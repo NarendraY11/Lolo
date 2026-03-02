@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Heart, Smile, Music, Sun, Shield, Coffee, Star, Anchor, Globe, Sparkles, Feather, Gem, Zap, Moon, Award } from 'lucide-react';
+import { Heart, Smile, Music, Sun, Shield, Coffee, Star, Anchor, Globe, Sparkles, Feather, Gem, Zap, Moon, Award, CloudRain, BookOpen, Clock, Gift, Flame } from 'lucide-react';
 
 const reasons = [
   {
@@ -77,15 +77,41 @@ const reasons = [
     title: "My Respect",
     description: "Pyaar ke saath saath, main aapki dil se izzat karta hoon.",
   },
+  {
+    icon: CloudRain,
+    title: "Your Resilience",
+    description: "Mushkil waqt mein bhi aapka hausla kabhi nahi toot-ta.",
+  },
+  {
+    icon: BookOpen,
+    title: "Your Wisdom",
+    description: "Aapki baatein aur samajhdaari mujhe hamesha sahi raah dikhati hain.",
+  },
+  {
+    icon: Clock,
+    title: "Every Moment",
+    description: "Aapke saath bitaya hua har pal mere liye anmol khazana hai.",
+  },
+  {
+    icon: Gift,
+    title: "My Greatest Gift",
+    description: "Aap meri zindagi ka sabse khoobsurat tohfa hain.",
+  },
+  {
+    icon: Flame,
+    title: "My Inspiration",
+    description: "Aap mujhe ek behtar insaan banne ke liye inspire karti hain.",
+  },
 ];
 
 export function ReasonsToLove() {
   return (
     <section className="py-20 px-4 max-w-6xl mx-auto">
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
+        initial={{ opacity: 0, filter: "blur(10px)" }}
+        whileInView={{ opacity: 1, filter: "blur(0px)" }}
+        viewport={{ once: true, margin: "-10%" }}
+        transition={{ duration: 1.2, ease: "easeOut" }}
         className="text-center mb-20"
       >
         <h2 className="font-serif text-5xl md:text-6xl text-rose-950 mb-6 tracking-tight">Why I Love You</h2>

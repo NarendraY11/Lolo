@@ -212,9 +212,25 @@ export default function App() {
 
         {/* Interactive Sections */}
         <div className="space-y-32">
-          <ReasonsToLove />
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-10%" }}
+            transition={{ duration: 1, ease: "easeOut" }}
+          >
+            <ReasonsToLove />
+          </motion.div>
+          
           {/* <LoveTimeline /> */}
-          <PhotoGallery />
+          
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-10%" }}
+            transition={{ duration: 1, ease: "easeOut" }}
+          >
+            <PhotoGallery />
+          </motion.div>
         </div>
 
         {/* Footer / Signature Area */}
